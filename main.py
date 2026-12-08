@@ -9,14 +9,15 @@ overnight -- except the 03:30 failure that cost real money.
 
 import os
 
-# Champion after round 1 (rank 1659, 39.4%): exact money/time verdict,
-# locked caption system, swap variables named, 280/280 chars.
+# Champion upgrade 2 (incumbent rank 135, 62.5%): 16 candidates, blind
+# swap-order duels vs incumbent + archetype; this line won clearly in
+# both orders against both. 277/280 chars, exact money, strike verdict.
 LINE = (
-    "0-2s 06:00 alarm+$26.12;'My AI farmed overnight—except 03:30.' "
-    "Caps:1-word72pt ArialBlack center;yellow $/time,red fail."
-    "2-8 claim02,8-14 swap-fail03:30,14-20 stake05,20-25 rehook net?,"
-    "25s $22.02→alarm Tomorrow$500? Gen-4 9:16,11Labs1.05x,CapCut1080p/30."
-    "Swap task/$/fail;lock rest."
+    "0-2s 06:00,$26.12:'It made money while I slept—until 03:30 lied.'"
+    "Caps1-word72pt ArialBlack center;yellow$/time,red lie."
+    "2-9 02 claim,9-16 strike1/3,16-22 05 stake,22-26 net$22.02?,"
+    "26-30'$500 tomorrow or strike2?'Gen-4 9:16,11Labs1.05x,CapCut1080p30."
+    "Swap task/$/lie;lock strikes."
 )
 
 print(LINE)
