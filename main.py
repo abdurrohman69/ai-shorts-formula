@@ -7,6 +7,8 @@ applied beat by beat to the example Short
 "I Let My AI Farm a Testnet While I Slept".
 """
 
+import os
+
 LINE = (
     "0-2s: 06:00 alarm, balance up - 'My AI farmed overnight?' "
     "Word-by-word bold-yellow center captions, highlight $/times. "
@@ -15,3 +17,8 @@ LINE = (
 )
 
 print(LINE)
+
+out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+os.makedirs(out_dir, exist_ok=True)
+with open(os.path.join(out_dir, "entry.txt"), "w") as f:
+    f.write(LINE)
